@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/lista-1/Ex1/Ex1.iml" filepath="$PROJECT_DIR$/lista-1/Ex1/Ex1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lista-1/Ex2/Ex2.iml" filepath="$PROJECT_DIR$/lista-1/Ex2/Ex2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboatorio-polimorfismo/Laboatorio-polimorfismo.iml" filepath="$PROJECT_DIR$/Laboatorio-polimorfismo/Laboatorio-polimorfismo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio-associacao/Laboratorio-associacao.iml" filepath="$PROJECT_DIR$/Laboratorio-associacao/Laboratorio-associacao.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio-heranca/Laboratorio-heranca.iml" filepath="$PROJECT_DIR$/Laboratorio-heranca/Laboratorio-heranca.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratório2/Laboratório2.iml" filepath="$PROJECT_DIR$/Laboratório2/Laboratório2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Lista-Abstracao-Encapsulamento-Heranca/Lista-Abstracao-Encapsulamento-Heranca.iml" filepath="$PROJECT_DIR$/Lista-Abstracao-Encapsulamento-Heranca/Lista-Abstracao-Encapsulamento-Heranca.iml" />
+      <module fileurl="file://$PROJECT_DIR$/POO.iml" filepath="$PROJECT_DIR$/POO.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio-associacao/contexto1/contexto1.iml" filepath="$PROJECT_DIR$/Laboratorio-associacao/contexto1/contexto1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio-associacao/contexto2/contexto2.iml" filepath="$PROJECT_DIR$/Laboratorio-associacao/contexto2/contexto2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio-associacao/contexto3/contexto3.iml" filepath="$PROJECT_DIR$/Laboratorio-associacao/contexto3/contexto3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio-associacao/contexto4/contexto4.iml" filepath="$PROJECT_DIR$/Laboratorio-associacao/contexto4/contexto4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/lista-1/lista-1.iml" filepath="$PROJECT_DIR$/lista-1/lista-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/prova/prova.iml" filepath="$PROJECT_DIR$/prova/prova.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratório2/tarefa-1/tarefa-1.iml" filepath="$PROJECT_DIR$/Laboratório2/tarefa-1/tarefa-1.iml" />
+    </modules>
+  </component>
+</project>
